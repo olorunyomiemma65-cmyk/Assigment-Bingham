@@ -14,8 +14,9 @@ hausa_dictionary ={
     "zo" : "come",
     "je" : "go",
     "ci" : "eat"
-    
 }
-word = input ("Enter a word")
+for word in hausa_dictionary:
+    print(word)
+word = input ("Enter a word:")
 if word not in hausa_dictionary:
     print("Hell no")
